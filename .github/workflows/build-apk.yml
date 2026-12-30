@@ -19,7 +19,9 @@ jobs:
           java-version: '17'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v4
+        uses: android-actions/setup-android@v3
+        with:
+          packages: ''
 
       - name: Pre-write Android SDK license hashes
         run: |
