@@ -1,0 +1,6 @@
+{
+  "name": "Doctor Assistant",
+  "description": "دستیار هوشمند و آفلاین پزشک با معماری صوتی دوگانه، تقویم شمسی و حفاظت محلی داده‌های بیمار",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

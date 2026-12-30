@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Doctor Assistant</string>
+    <string name="app_name_persian">دستیار پزشک</string>
+    <string name="app_tagline">دستیار هوشمند و کاملاً آفلاین مطب با حفاظت محلی داده‌های بیمار</string>
+
+    <!-- Navigation & Modules (12 planned screens) -->
+    <string name="nav_onboarding">راه‌اندازی اولیه</string>
+    <string name="nav_dashboard">داشبورد</string>
+    <string name="nav_patients">بیماران</string>
+    <string name="nav_records">پرونده الکترونیکی</string>
+    <string name="nav_voice">ثبت صوتی</string>
+    <string name="nav_appointments">نوبت‌ها</string>
+    <string name="nav_prescriptions">نسخه‌نویسی</string>
+    <string name="nav_diagnostics">آزمایش و تصاویر</string>
+    <string name="nav_accounting">حسابداری مطب</string>
+    <string name="nav_reports">گزارش‌گیری</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="nav_backup">پشتیبان‌گیری</string>
+
+    <!-- Status Badges & Honesty Labels -->
+    <string name="status_ready">فعال</string>
+    <string name="status_scaffolded">فاز بعدی</string>
+    <string name="status_offline_only">کاملاً آفلاین</string>
+    <string name="status_online">متصل به اینترنت</string>
+    <string name="status_no_internet">بدون اینترنت</string>
+    <string name="status_metered">اینترنت همراه (محدود)</string>
+    <string name="status_local_encrypted">محلی و رمزنگاری‌شده</string>
+    <string name="status_consent_required">نیازمند رضایت صریح</string>
+
+    <!-- Common Actions & Accessibility -->
+    <string name="action_back">بازگشت</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_continue">ادامه</string>
+    <string name="action_start_app">شروع کار با برنامه</string>
+    <string name="action_clear">پاک کردن</string>
+    <string name="action_open_settings">تنظیمات صوتی</string>
+    <string name="action_refresh">به‌روزرسانی وضعیت</string>
+    <string name="cd_app_logo">نشان دستیار پزشک</string>
+    <string name="cd_welcome_banner">تصویر معرفی فضای آرام و محرمانه مطب</string>
+    <string name="cd_privacy_shield">نشان حفاظت محلی داده‌ها</string>
+    <string name="cd_back_button">بازگشت به صفحه قبل</string>
+    <string name="cd_settings_button">ورود به تنظیمات</string>
+    <string name="cd_module_icon">آیکون ماژول</string>
+</resources>
