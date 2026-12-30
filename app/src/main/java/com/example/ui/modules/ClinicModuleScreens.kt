@@ -61,6 +61,7 @@ private fun parseDate(raw: String): String? =
 private const val BAD_DATE = "تاریخ شمسی معتبر وارد کنید (مثال: 1405/10/08)."
 private const val NEED_PATIENT = "بیمار را انتخاب کنید."
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ClinicModuleScreen(route: AppRoute, container: AppContainer, onBack: () -> Unit) {
     val patients by remember { container.patientRepository.allPatients }
